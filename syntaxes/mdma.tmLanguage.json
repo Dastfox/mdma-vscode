@@ -82,7 +82,7 @@
         },
 
         "block-name-line": {
-            "match": "^([A-Za-z0-9][A-Za-z0-9-]*)\\s*$",
+            "match": "^([A-Za-z0-9_][A-Za-z0-9_-]*)\\s*$",
             "captures": {
                 "1": { "name": "entity.name.tag.block.mdma markup.bold.mdma" }
             }

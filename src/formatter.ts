@@ -13,9 +13,9 @@
 
 const INPUT_DECL_RE =
   /^([A-Za-z_][A-Za-z0-9_]*)\s*:\s*(string\[\]|number\[\]|object\[\]|string|number|boolean|object)\s*(?:=\s*([\s\S]+))?$/;
-const SIMPLE_HEADER_RE = /^<([A-Za-z0-9][A-Za-z0-9-]*)>$/;
-const OPEN_HEADER_RE = /^<\s*([A-Za-z0-9][A-Za-z0-9-]*)?\s*$/;
-const BARE_NAME_LINE_RE = /^([A-Za-z0-9][A-Za-z0-9-]*)$/;
+const SIMPLE_HEADER_RE = /^<([A-Za-z0-9_][A-Za-z0-9_-]*)>$/;
+const OPEN_HEADER_RE = /^<\s*([A-Za-z0-9_][A-Za-z0-9_-]*)?\s*$/;
+const BARE_NAME_LINE_RE = /^([A-Za-z0-9_][A-Za-z0-9_-]*)$/;
 const CLOSE_HEADER_RE = /^>\s*$/;
 const MULTIPLE_MOD_RE = /^multiple\s*:\s*([A-Za-z_][A-Za-z0-9_]*)\s+in\s+([A-Za-z_][A-Za-z0-9_]*)$/;
 const NAME_MOD_RE = /^name\s*:\s*(.+)$/;

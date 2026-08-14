@@ -36,8 +36,8 @@ const CONTROL_LINE_PLACEHOLDER = "<!-- -->";
 // ranges and body errors are numbered relative to the block, not the file.
 const INPUT_DECL_RE =
   /^[A-Za-z_][A-Za-z0-9_]*\s*:\s*(string\[\]|number\[\]|object\[\]|string|number|boolean|object)\s*(?:=\s*[\s\S]+)?$/;
-const SIMPLE_HEADER_RE = /^<([A-Za-z0-9][A-Za-z0-9-]*)>$/;
-const OPEN_HEADER_RE = /^<\s*([A-Za-z0-9][A-Za-z0-9-]*)?\s*$/;
+const SIMPLE_HEADER_RE = /^<([A-Za-z0-9_][A-Za-z0-9_-]*)>$/;
+const OPEN_HEADER_RE = /^<\s*([A-Za-z0-9_][A-Za-z0-9_-]*)?\s*$/;
 const CLOSE_HEADER_RE = /^>\s*$/;
 const CONTROL_TAG_LINE_RE =
   /^\{%-?\s*(if\s+[\s\S]+|elif\s+[\s\S]+|else|endif|for\s+[A-Za-z_][A-Za-z0-9_]*\s+in\s+[\s\S]+|endfor)\s*-?%\}$/;
