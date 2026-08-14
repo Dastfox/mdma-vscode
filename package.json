@@ -30,7 +30,7 @@
     },
     "dependencies": {
         "markdownlint": "^0.41.0",
-        "typescript-mdma": "^0.6.0"
+        "typescript-mdma": "^0.7.0"
     },
     "devDependencies": {
         "@types/node": "^20.0.0",
